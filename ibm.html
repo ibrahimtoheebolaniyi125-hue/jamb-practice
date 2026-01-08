@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAMB</title>
+    <style>
+        body{
+
+            background: #fff;
+            text-align: center;
+            animation: fadein 1.5s ease-in; 
+        }
+        .ibr{
+            font-family: "Lucida Console", "Courier New", monospace;
+            border-radius: 40px;
+            padding: 30px;
+            font-size: 20px;
+            background:#555;
+            color: #fff;
+            animation: fadein 1.5s ease-in; 
+
+        }
+        .ola{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            opacity: 0;
+            animation: fadein 2s ease-in forwards;
+         text-transform: capitalize;
+          
+
+        }
+        /*animation keyframe*/
+        @keyframes fadein {
+            from{
+                opacity: 0;
+                transform: translateY(0);
+            }
+            to{
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .container{
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 40px;
+
+        }
+        nav li{
+            list-style: none;
+        }
+        nav li a{
+            text-decoration: none;
+            padding: 10px;
+            color: #555;
+        }
+        nav{
+            display: flex;
+            align-items: center;
+        }
+        .bat{
+            width: auto;
+            height: 40px;
+            align-self: center;
+            padding: 5px 30px;
+            color: #000;
+            background: rgb(14, 200, 55);
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+
+        
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div>
+            <img src="img/jamb.png" alt="" width="70px"> 
+            
+        </div>
+        <nav>
+            <li><a href="home">Home</a></li>
+            <li><a href="home">About</a></li>
+            <li><a href="home">Jamb Brochure</a></li>
+            <li><a href="home">Contact us</a></li>
+        </nav>
+        <a href="">
+            <button class="bat">Sign up</button>
+        </a>
+    </div>
+    
+    <div class="ibr">
+        <h1>JAMB 2026</h1>
+        <P class="ola">the joint admissions and matriculation board refers to the nationwide tertiary admission examition cycle in nigeria for candidates seeking entry into universities, polytechnics,colleges of education. and other higher institutions.The 2026 unified tertiary matriculation examination examination (UTME) and direct entry (DE) exercises are sheldue to take place after a formal registration period, with registrayion expected to commenced in early 2026 and run for several weeks.so candidates should watch for official announcements on specific dates and deadlines. </P>
+    </div>
+</body>
+</html>
